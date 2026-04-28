@@ -1,0 +1,112 @@
+<head>
+<meta charset="UTF-8">
+<title>Flashcard Review</title>
+<style>
+body{
+font-family: Arial, sans-serif;
+background: linear-gradient(135deg, #1e3c72, #2a5298);
+margin: 0;
+padding: 0;
+color: white;
+text-align: center;
+}
+from {
+opacity: 0;
+transform: translateY(-30px);
+}
+to{
+opacity: 1;
+transform: translateY(0);
+}
+h1 {
+margin-top: 30px;
+animation: fadeIn 1.5s ease;
+}
+.container {
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+gap: 20px;
+padding: 40px;
+}
+.card{
+width: 220px;
+height: 150px;
+background: white;
+color: black;
+border-radius: 12px;
+position: relative;
+overflow: hidden;
+cursor: pointer;
+box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+transition: transform 0.3s;
+}
+.card:hover{
+transform: scale(1.05);
+}
+.question, .answer {
+position: absolute;
+width: 100%;
+height: 100%;
+display: flex;
+align-items: center;
+justify-content: center;
+padding: 10px;
+text-align: center;
+transition: opacity 0.5s ease, transform 0.5s ease;
+}
+.question {
+font-weight: bold;
+}
+.answer {
+background: #2a5298;
+color: white;
+opacity: 0;
+transform: translateY(100%);
+}
+/* Reveal on hover */
+.card:hover .answer {
+opacity: 1;
+transform: translateY(0);
+}
+.card:hover .question {
+opacity: 0;
+}
+</style>
+</head>
+<body>
+<h1>History Flashcards</h1>
+<div class="container">
+<div class="card">
+<div class="question">Who was the first U.S. President?</div>
+<div class="answer">George Washington</div>
+</div>
+<div class="card">
+<div class="question">What year did WW2 end?</div>
+<div class="answer">1945</div>
+</div>
+<div class="card">
+<div class="question">What is the capital of France?</div>
+<div class="answer">Paris</div>
+</div>
+<div class="card">
+<div class="question">Who wrote the Declaration of Independence?</div>
+<div class="answer">Thomas Jefferson</div>
+</div>
+<div class="card">
+<div class="question">What empire did Julius Caesar belong to?</div>
+<div class="answer">Roman Empire</div>
+</div>
+<div class="card">
+<div class="question">What year was America founded?</div>
+<div class="answer">1776</div>
+</div>
+<div class="card">
+<div class="question">Who was Martin Luther King Jr.?</div>
+<div class="answer">Civil Rights Leader</div>
+</div>
+<div class="card">
+<div class="question">What was the Cold War?</div>
+<div class="answer">Tension between U.S. and USSR</div>
+</div>
+</div>
